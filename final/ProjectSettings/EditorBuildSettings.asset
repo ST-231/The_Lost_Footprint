@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: bb993fa9f3b58f049b4efb89ffa5feb8
+  - enabled: 1
+    path: Assets/Scenes/snow.unity
+    guid: f94565cb57d9b044b809d794d36a742d
+  - enabled: 1
+    path: Assets/Scenes/Scene.unity
+    guid: d57973a1bebdd054cbe0a992d93ba9b1
+  m_configObjects: {}

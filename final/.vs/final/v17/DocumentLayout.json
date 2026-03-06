@@ -1,0 +1,317 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity\\project\\final\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|d:\\unity\\project\\final\\assets\\scenes\\scene\\guidemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scene\\guidemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|D:\\Unity\\project\\final\\assets\\sky\\skybox\\shaders\\lapusky.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\sky\\skybox\\shaders\\lapusky.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|D:\\Unity\\project\\final\\assets\\sky\\skybox\\shaders\\skybox.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\sky\\skybox\\shaders\\skybox.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|D:\\Unity\\project\\final\\assets\\sky\\skybox\\shaders\\toonbasic.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\sky\\skybox\\shaders\\toonbasic.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|d:\\unity\\project\\final\\assets\\sky\\skybox\\scripts\\clock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\sky\\skybox\\scripts\\clock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|D:\\Unity\\project\\final\\assets\\scenes\\scene\\setting\\timespeedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scene\\setting\\timespeedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|D:\\Unity\\project\\final\\assets\\scenes\\scene\\sl\\read.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scene\\sl\\read.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|D:\\Unity\\project\\final\\assets\\animal\\fox\\controller\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\animal\\fox\\controller\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|D:\\Unity\\project\\final\\assets\\animal\\bear\\scripts\\bear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\animal\\bear\\scripts\\bear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|D:\\Unity\\project\\final\\assets\\animal\\fox\\controller\\scripts\\playervalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\animal\\fox\\controller\\scripts\\playervalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|D:\\Unity\\project\\final\\assets\\scenes\\scene\\sl\\load.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scene\\sl\\load.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|D:\\Unity\\project\\final\\assets\\scenes\\scene\\sl\\save.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scene\\sl\\save.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|D:\\Unity\\project\\final\\assets\\scenes\\scene\\setting\\volumecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scene\\setting\\volumecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|D:\\Unity\\project\\final\\assets\\scenes\\scene\\setting\\bgmmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scene\\setting\\bgmmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|D:\\Unity\\project\\final\\assets\\scenes\\scene\\menubutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scene\\menubutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|D:\\Unity\\project\\final\\assets\\scenes\\scene\\pausebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scene\\pausebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|D:\\Unity\\project\\final\\assets\\animal\\fox\\controller\\scripts\\input\\playeractionsinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\animal\\fox\\controller\\scripts\\input\\playeractionsinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|D:\\Unity\\project\\final\\assets\\animal\\fox\\controller\\scripts\\input\\playerlocomotioninput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858C28F2-1B8C-9FF8-BF09-4B58E2AD881A}|Assembly-CSharp.csproj|solutionrelative:assets\\animal\\fox\\controller\\scripts\\input\\playerlocomotioninput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GuideManager.cs",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\GuideManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene\\GuideManager.cs",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\GuideManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene\\GuideManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T12:48:14.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Animal\\FOX\\Controller\\Scripts\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Animal\\FOX\\Controller\\Scripts\\PlayerController.cs",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Animal\\FOX\\Controller\\Scripts\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Animal\\FOX\\Controller\\Scripts\\PlayerController.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAApwNAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T07:25:38.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PlayerLocomotionInput.cs",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Animal\\FOX\\Controller\\Scripts\\Input\\PlayerLocomotionInput.cs",
+              "RelativeDocumentMoniker": "Assets\\Animal\\FOX\\Controller\\Scripts\\Input\\PlayerLocomotionInput.cs",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Animal\\FOX\\Controller\\Scripts\\Input\\PlayerLocomotionInput.cs",
+              "RelativeToolTip": "Assets\\Animal\\FOX\\Controller\\Scripts\\Input\\PlayerLocomotionInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T07:25:30.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PlayerActionsInput.cs",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Animal\\FOX\\Controller\\Scripts\\Input\\PlayerActionsInput.cs",
+              "RelativeDocumentMoniker": "Assets\\Animal\\FOX\\Controller\\Scripts\\Input\\PlayerActionsInput.cs",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Animal\\FOX\\Controller\\Scripts\\Input\\PlayerActionsInput.cs",
+              "RelativeToolTip": "Assets\\Animal\\FOX\\Controller\\Scripts\\Input\\PlayerActionsInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T07:25:24.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Bear.cs",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Animal\\BEAR\\Scripts\\Bear.cs",
+              "RelativeDocumentMoniker": "Assets\\Animal\\BEAR\\Scripts\\Bear.cs",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Animal\\BEAR\\Scripts\\Bear.cs",
+              "RelativeToolTip": "Assets\\Animal\\BEAR\\Scripts\\Bear.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAEwKUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T07:24:28.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PlayerValue.cs",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Animal\\FOX\\Controller\\Scripts\\PlayerValue.cs",
+              "RelativeDocumentMoniker": "Assets\\Animal\\FOX\\Controller\\Scripts\\PlayerValue.cs",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Animal\\FOX\\Controller\\Scripts\\PlayerValue.cs",
+              "RelativeToolTip": "Assets\\Animal\\FOX\\Controller\\Scripts\\PlayerValue.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T07:17:40.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LapuSky.shader",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Sky\\SkyBox\\Shaders\\LapuSky.shader",
+              "RelativeDocumentMoniker": "Assets\\Sky\\SkyBox\\Shaders\\LapuSky.shader",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Sky\\SkyBox\\Shaders\\LapuSky.shader",
+              "RelativeToolTip": "Assets\\Sky\\SkyBox\\Shaders\\LapuSky.shader",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAB8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-01-16T06:03:43.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Skybox.shader",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Sky\\SkyBox\\Shaders\\Skybox.shader",
+              "RelativeDocumentMoniker": "Assets\\Sky\\SkyBox\\Shaders\\Skybox.shader",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Sky\\SkyBox\\Shaders\\Skybox.shader",
+              "RelativeToolTip": "Assets\\Sky\\SkyBox\\Shaders\\Skybox.shader",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAMMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-01-16T06:03:41.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ToonBasic.shader",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Sky\\SkyBox\\Shaders\\ToonBasic.shader",
+              "RelativeDocumentMoniker": "Assets\\Sky\\SkyBox\\Shaders\\ToonBasic.shader",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Sky\\SkyBox\\Shaders\\ToonBasic.shader",
+              "RelativeToolTip": "Assets\\Sky\\SkyBox\\Shaders\\ToonBasic.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-01-16T06:03:37.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Read.cs",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\SL\\Read.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene\\SL\\Read.cs",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\SL\\Read.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene\\SL\\Read.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwAoAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T14:05:31.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Save.cs",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\SL\\Save.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene\\SL\\Save.cs",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\SL\\Save.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene\\SL\\Save.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAiwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T11:44:31.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Load.cs",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\SL\\Load.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene\\SL\\Load.cs",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\SL\\Load.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene\\SL\\Load.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwEsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T11:44:39.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TimeSpeedController.cs",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\Setting\\TimeSpeedController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene\\Setting\\TimeSpeedController.cs",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\Setting\\TimeSpeedController.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene\\Setting\\TimeSpeedController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T11:12:17.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VolumeController.cs",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\Setting\\VolumeController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene\\Setting\\VolumeController.cs",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\Setting\\VolumeController.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene\\Setting\\VolumeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T10:09:44.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BgmManager.cs",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\Setting\\BgmManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene\\Setting\\BgmManager.cs",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\Setting\\BgmManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene\\Setting\\BgmManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T10:09:39.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MenuButton.cs",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\MenuButton.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene\\MenuButton.cs",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\MenuButton.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene\\MenuButton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-13T13:44:28.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PauseButton.cs",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\PauseButton.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene\\PauseButton.cs",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Scenes\\Scene\\PauseButton.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene\\PauseButton.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAiwK0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-13T09:07:36.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Clock.cs",
+              "DocumentMoniker": "D:\\Unity\\project\\final\\Assets\\Sky\\SkyBox\\Scripts\\Clock.cs",
+              "RelativeDocumentMoniker": "Assets\\Sky\\SkyBox\\Scripts\\Clock.cs",
+              "ToolTip": "D:\\Unity\\project\\final\\Assets\\Sky\\SkyBox\\Scripts\\Clock.cs",
+              "RelativeToolTip": "Assets\\Sky\\SkyBox\\Scripts\\Clock.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAYwJMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-13T08:41:28.986Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

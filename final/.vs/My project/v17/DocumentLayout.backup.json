@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity\\project\\My project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|d:\\unity\\project\\my project\\assets\\animal\\foxbaby\\foxbabysnow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\animal\\foxbaby\\foxbabysnow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|D:\\Unity\\project\\My project\\assets\\scenes\\scene\\pausebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scene\\pausebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|D:\\Unity\\project\\My project\\assets\\sky\\skybox\\shaders\\skybox.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\sky\\skybox\\shaders\\skybox.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|D:\\Unity\\project\\My project\\assets\\sky\\skybox\\shaders\\lapusky.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\sky\\skybox\\shaders\\lapusky.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FoxBabySnow.cs",
+              "DocumentMoniker": "D:\\Unity\\project\\My project\\Assets\\Animal\\FoxBaby\\FoxBabySnow.cs",
+              "RelativeDocumentMoniker": "Assets\\Animal\\FoxBaby\\FoxBabySnow.cs",
+              "ToolTip": "D:\\Unity\\project\\My project\\Assets\\Animal\\FoxBaby\\FoxBabySnow.cs",
+              "RelativeToolTip": "Assets\\Animal\\FoxBaby\\FoxBabySnow.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAkwM4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T11:17:20.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PauseButton.cs",
+              "DocumentMoniker": "D:\\Unity\\project\\My project\\Assets\\Scenes\\Scene\\PauseButton.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene\\PauseButton.cs",
+              "ToolTip": "D:\\Unity\\project\\My project\\Assets\\Scenes\\Scene\\PauseButton.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene\\PauseButton.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAgwIIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T08:59:01.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Skybox.shader",
+              "DocumentMoniker": "D:\\Unity\\project\\My project\\Assets\\Sky\\SkyBox\\Shaders\\Skybox.shader",
+              "RelativeDocumentMoniker": "Assets\\Sky\\SkyBox\\Shaders\\Skybox.shader",
+              "ToolTip": "D:\\Unity\\project\\My project\\Assets\\Sky\\SkyBox\\Shaders\\Skybox.shader",
+              "RelativeToolTip": "Assets\\Sky\\SkyBox\\Shaders\\Skybox.shader",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAIwMMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-01-09T08:24:52.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LapuSky.shader",
+              "DocumentMoniker": "D:\\Unity\\project\\My project\\Assets\\Sky\\SkyBox\\Shaders\\LapuSky.shader",
+              "RelativeDocumentMoniker": "Assets\\Sky\\SkyBox\\Shaders\\LapuSky.shader",
+              "ToolTip": "D:\\Unity\\project\\My project\\Assets\\Sky\\SkyBox\\Shaders\\LapuSky.shader",
+              "RelativeToolTip": "Assets\\Sky\\SkyBox\\Shaders\\LapuSky.shader",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAAwMMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-01-09T08:21:56.287Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
